@@ -20,10 +20,12 @@ Chongjie Si, Xiaokang Yang, **Wei Shen**. <font color='Navy'>See Further for Par
 
 Siyuan Qiao, Huiyu Wang, Chenxi Liu, **Wei Shen**, Alan Yuille. <font color='Navy'>Micro-Batch Training with Batch-Channel Normalization and Weight Standardization</font>. **arXiv:1903.10520**. ([PDF](https://arxiv.org/pdf/1903.10520.pdf))
 
+**2027**
+======
+Zelin Peng, Zhengqin Xu, Changsong Wen, Yu Huang, Yaoming Wang, Xiaokang Yang, **Wei Shen**. <font color='Navy'>HyperCLIP++: Fine-tuning CLIP for Open-vocabulary Semantic Segmentation in Hyperbolic Space</font>. **IEEE Trans. Pattern Analysis and Machine Intelligence**, 49(1): 510 - 525, 2027. ([PDF](https://arxiv.org/pdf/2609.24564))
+
 **2026**
 ======
-Zelin Peng, Zhengqin Xu, Changsong Wen, Yu Huang, Yaoming Wang, Xiaokang Yang, **Wei Shen**. <font color='Navy'>HyperCLIP++: Fine-tuning CLIP for Open-vocabulary Semantic Segmentation in Hyperbolic Space</font>. **IEEE Trans. Pattern Analysis and Machine Intelligence**, 2026. ([PDF](https://arxiv.org/pdf/2609.24564))
-
 Chongjie Si, Zhiyi Shi, Shifan Zhang, Xiaokang Yang, Hanspeter Pfister, **Wei Shen**. <font color='Navy'>Task-Specific Directions: Definition, Exploration, and Utilization in Parameter Efficient Fine-Tuning</font>. **IEEE Trans. Pattern Analysis and Machine Intelligence**, 48(6): 6754 - 6770, 2026. ([PDF](https://arxiv.org/pdf/2409.01035))
 
 Kailing Wang, Chen Yang, Keyang Zhao, Xiaokang Yang, **Wei Shen**. <font color='Navy'>Visually Realistic Tissue Deformation Simulation
