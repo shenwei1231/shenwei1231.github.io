@@ -28,6 +28,7 @@ Wei Shen is a professor at the Artificial Intelligence Institute, Shanghai Jiao 
 
 **Recent News**
 ======
+- Three papers have been accepted to ICLR 2027.
 - One paper has been accepted to IEEE TMI.
 >* [Visually Realistic Tissue Deformation Simulation from Monocular Surgical Videos](https://arxiv.org/abs/2412.02359)
 - Two papers have been accepted to NeurIPS 2026.
