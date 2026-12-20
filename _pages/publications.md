@@ -28,14 +28,14 @@ Yu Huang, Hongkai Meng, Zelin Peng, Changsong Wen, Xiaokang Yang, **Wei Shen**. 
 
 Zanwei Zhou, Yizhen Zhang, Xijun Wang, Xiaobo Shu, Ziheng Chen, Yuchi Xu, Wenbo Su, **Wei Shen**, Bo Zheng. <font color='Navy'>History Dropout for Long-Horizon Autoregressive Video Generation</font>. **International Conference on Learning Representations (ICLR)**, San Francisco, USA, 2027.
 
-Sikuang Li, Chen Yang, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, **Wei Shen**, Qi Tian. <font color='Navy'>SCULPT: Subtractive Composition for 3D Part Generation</font>. **International Conference on Learning Representations (ICLR)**, San Francisco, USA, 2027.
+Sikuang Li, Chen Yang, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, **Wei Shen**, Qi Tian. <font color='Navy'>SCULPT: Subtractive Composition for 3D Part Generation</font>. **International Conference on Learning Representations (ICLR)**, San Francisco, USA, 2027. ([PDF](https://arxiv.org/pdf/2608.13541))
 
 **2026**
 ======
 Chongjie Si, Zhiyi Shi, Shifan Zhang, Xiaokang Yang, Hanspeter Pfister, **Wei Shen**. <font color='Navy'>Task-Specific Directions: Definition, Exploration, and Utilization in Parameter Efficient Fine-Tuning</font>. **IEEE Trans. Pattern Analysis and Machine Intelligence**, 48(6): 6754 - 6770, 2026. ([PDF](https://arxiv.org/pdf/2409.01035))
 
 Kailing Wang, Chen Yang, Keyang Zhao, Xiaokang Yang, **Wei Shen**. <font color='Navy'>Visually Realistic Tissue Deformation Simulation
-from Monocular Surgical Videos</font>. **IEEE Trans. Medical Imaging**, 2026. ([PDF](https://arxiv.org/abs/2412.02359))([Project Page](loping151.github.io/vdsim))
+from Monocular Surgical Videos</font>. **IEEE Trans. Medical Imaging**, 2026. ([PDF](https://arxiv.org/abs/2412.02359))([Project Page](https://loping151.github.io/vdsim/))
 
 Tongkun Guan, Yutong Cai, Haocheng Wang, Zijian Hu, **Wei Shen**, Xiaokang Yang. <font color='Navy'>BPE-Level Visual-Textual Alignment for Multi-Scene Text Retrieval</font>. **IEEE Trans. Image Processing**, 35: 9661 - 9674, 2026.
 

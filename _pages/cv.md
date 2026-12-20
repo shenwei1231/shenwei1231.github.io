@@ -52,6 +52,7 @@ Academic Service
 * Conference Area Chair
 	* ICML 2027, CVPR 2027, ICLR 2027, ECCV 2026, ICML 2026, CVPR 2026, NeurIPS 2025, ICML 2025, ICCV 2025, NeurIPS 2024, WACV 2024, NeurIPS 2023, CVPR 2023, CVPR 2022, ACCV 2022
 * Journal Reviewer	
+	* Nature Computational Science
 	* IEEE Transactions on Pattern Analysis and Machine Intelligence
     * IEEE Transactions on Image Processing
 	* IEEE Transactions on Medical Imaging
