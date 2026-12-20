@@ -24,6 +24,12 @@ Siyuan Qiao, Huiyu Wang, Chenxi Liu, **Wei Shen**, Alan Yuille. <font color='Nav
 ======
 Zelin Peng, Zhengqin Xu, Changsong Wen, Yu Huang, Yaoming Wang, Xiaokang Yang, **Wei Shen**. <font color='Navy'>HyperCLIP++: Fine-tuning CLIP for Open-vocabulary Semantic Segmentation in Hyperbolic Space</font>. **IEEE Trans. Pattern Analysis and Machine Intelligence**, 49(1): 510 - 525, 2027. ([PDF](https://arxiv.org/pdf/2609.24564))
 
+Yu Huang, Hongkai Meng, Zelin Peng, Changsong Wen, Xiaokang Yang, **Wei Shen**.  <font color='Navy'>NOCSFlow: Learning Dense Canonical Fields for Monocular Category-Level 9D Pose Estimation</font>. **International Conference on Learning Representations (ICLR)**, San Francisco, USA, 2027.
+
+Zanwei Zhou, Yizhen Zhang, Xijun Wang, Xiaobo Shu, Ziheng Chen, Yuchi Xu, Wenbo Su, **Wei Shen**, Bo Zheng. <font color='Navy'>History Dropout for Long-Horizon Autoregressive Video Generation</font>. **International Conference on Learning Representations (ICLR)**, San Francisco, USA, 2027.
+
+Sikuang Li, Chen Yang, Jiemin Fang, Jiazhong Cen, Yuhe Wei, Jichen Pang, **Wei Shen**, Qi Tian. <font color='Navy'>SCULPT: Subtractive Composition for 3D Part Generation</font>. **International Conference on Learning Representations (ICLR)**, San Francisco, USA, 2027.
+
 **2026**
 ======
 Chongjie Si, Zhiyi Shi, Shifan Zhang, Xiaokang Yang, Hanspeter Pfister, **Wei Shen**. <font color='Navy'>Task-Specific Directions: Definition, Exploration, and Utilization in Parameter Efficient Fine-Tuning</font>. **IEEE Trans. Pattern Analysis and Machine Intelligence**, 48(6): 6754 - 6770, 2026. ([PDF](https://arxiv.org/pdf/2409.01035))
